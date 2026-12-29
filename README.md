@@ -1,6 +1,15 @@
 # Manufacturing Benchmark Dataset
 
-Can a faster inventory refresh cover the wrong job? Two receipts can produce identical stock totals, shortage counts and revision numbers while supplying different jobs. This suite checks each decision before it measures delivery.
+[![Correctness and packaging on main](https://github.com/Echo-Scorpion/manufacturing-benchmarks/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Echo-Scorpion/manufacturing-benchmarks/actions/workflows/ci.yml) · [Apache-2.0](LICENSE)
+
+**Can a faster inventory refresh cover the wrong job?** In the [six-part example](mfgbench/cases/twins.json), two alternative receipts produce identical stock totals and shortage counts. Only one supplies job `J0002`.
+
+| Receive three units of | Known total | Revision | Covered / short / unknown | Job covered |
+| --- | ---: | ---: | --- | --- |
+| `0002` | 2.75 | 11 | 1 / 3 / 2 | `J0002` |
+| `0006` | 2.75 | 11 | 1 / 3 / 2 | `J0006` |
+
+The [inventory check](mfgbench/checks.py) compares the identity of each covered job before any timing begins.
 
 Generate fictional manufacturing data from [documented recipes](docs/RECIPES.md), compare exact answers in Python and TypeScript, then benchmark ordinary JSON against alternatives. [Data provenance](docs/PROVENANCE.md) explains what is generated, how the answers are checked and which components are optional.
 
@@ -28,6 +37,8 @@ The [input](examples/01-update-null/input.json) receives exactly three units of 
 
 The original `rows` retain their starting values, including the null for `0002`. The final revision is 11. Run `python app.py --evidence examples/01-update-null` to see the updated rows and individual job decisions. The verifier ends with `6/6 implementation cases matched.`
 
+To check the separate six-part comparison above, run `python -m mfgbench check --suite inventory-v1`. Look for `equal_totals_different_jobs` set to `true` under `passed`. The [recipe](docs/RECIPES.md#inventory-v1) explains how to derive both answers.
+
 ## Check another implementation
 
 With Node.js 22.21.1 or a newer runtime with native TypeScript support, run the independent [TypeScript implementation](ports/inventory.mts). It requires no npm install.
@@ -37,7 +48,7 @@ python verify.py --run node ports/inventory.mts
 python -m mfgbench check --independent
 ```
 
-Expect six matches again. The second command compares 64 inputs including the six originals, checks the 500-row delivery history in JavaScript and exercises the domain examples. Its JSON result includes `corruptions_blocked` equal to 28. A mismatch exits nonzero. To check Python alone, use `python -m mfgbench check`.
+Expect six matches again. The second command compares 64 inputs including the six originals, checks the 500-row delivery history in JavaScript and exercises the domain examples. Its JSON result includes `corruptions_blocked` equal to 28. A mismatch exits nonzero. To check all workloads with Python alone, use `python -m mfgbench check`.
 
 ## Replay a lost reply
 

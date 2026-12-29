@@ -2,9 +2,9 @@
 
 ## Report a concern privately
 
-For the current main branch, use **Security → Report a vulnerability** on the [repository security page](https://github.com/Echo-Scorpion/manufacturing-benchmarks/security) when the option is available.
+For the current `main` branch, [report a vulnerability privately on GitHub](https://github.com/Echo-Scorpion/manufacturing-benchmarks/security/advisories/new).
 
-If the button is unavailable, use an established private channel to the repository owner. If you have no such channel, open an issue titled **Request for a private security contact** with only a request for a reporting channel. Keep the details private until the maintainer supplies that channel. See [GitHub’s private reporting guide](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
+If the form is unavailable, use an established private channel to the repository owner. If you have no such channel, open an issue titled **Request for a private security contact** with only a request for a reporting channel. Keep the details private until the maintainer supplies that channel. See [GitHub’s private reporting guide](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
 
 In the private report, include the affected revision, operating system and runtime versions, a minimal fictional reproduction, the observed behavior and impact. Omit personal information, credentials, private datasets and raw machine reports. Allow time for investigation and coordinate any disclosure with the maintainer. There is no guaranteed response time or backport schedule.
 
