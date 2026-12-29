@@ -1,0 +1,52 @@
+{
+  "status": "snapshot",
+  "rows": [
+    {
+      "part": "0001",
+      "label": "Plate",
+      "on_hand": "0.500000"
+    },
+    {
+      "part": "0002",
+      "label": "Rail, Ø",
+      "on_hand": null
+    }
+  ],
+  "jobs": [
+    {
+      "job": "J0001",
+      "part": "0001",
+      "required": 3
+    },
+    {
+      "job": "J0002",
+      "part": "0002",
+      "required": 1
+    }
+  ],
+  "pages": [
+    [
+      "0001"
+    ],
+    [
+      "0002"
+    ]
+  ],
+  "before": {
+    "known_micro": 500000,
+    "nulls": 1,
+    "absent": 0,
+    "covered": 0,
+    "short": 1,
+    "unknown": 1
+  },
+  "after": {
+    "known_micro": 500000,
+    "nulls": 1,
+    "absent": 0,
+    "covered": 0,
+    "short": 1,
+    "unknown": 1
+  },
+  "final_revision": 10
+}

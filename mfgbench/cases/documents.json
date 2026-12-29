@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "document": "DR-007",
+  "scope": "west",
+  "pages": ["Cover · Δ\n", "Plate Ø 8\n", "Fit 3 clips\n", "Appendix 004\n"],
+  "replace": [2, "Plate Ø 9\n"],
+  "request": [3, 2],
+  "expected": {
+    "changed": [2],
+    "previous": "Cover · Δ\nPlate Ø 8\nFit 3 clips\nAppendix 004\n",
+    "selected": ["Fit 3 clips\n", "Plate Ø 9\n"],
+    "current": "Cover · Δ\nPlate Ø 9\nFit 3 clips\nAppendix 004\n"
+  }
+}

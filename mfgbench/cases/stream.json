@@ -1,0 +1,16 @@
+{
+  "version": 1, "count": 1000, "seed": 1, "size": 500,
+  "command": ["receive-17",10,"0002","3.000000"],
+  "checkpoints": [
+    ["fresh","page",1,1,10,0,false],
+    ["confirmed","confirmed",2,1,10,0,false],
+    ["turn","page",3,2,10,0,false],
+    ["return","page",5,1,10,0,false],
+    ["interrupted","lost",5,1,10,1,true],
+    ["recovered","delta",6,1,11,1,false],
+    ["late","suppressed",6,1,11,1,false],
+    ["stale","stale",6,1,11,1,false],
+    ["reopened","page",7,1,11,1,false],
+    ["revoked","denied",7,null,null,1,false]
+  ]
+}

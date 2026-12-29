@@ -1,0 +1,86 @@
+{
+  "status": "stale",
+  "rows": [
+    {
+      "part": "0001",
+      "label": "Plate",
+      "on_hand": "-0.375000"
+    },
+    {
+      "part": "0002",
+      "label": "Rail, Ø",
+      "on_hand": null
+    },
+    {
+      "part": "0003",
+      "label": "Clip"
+    },
+    {
+      "part": "0004",
+      "label": "Guide",
+      "on_hand": "0.000000"
+    },
+    {
+      "part": "0005",
+      "label": "Plate",
+      "on_hand": "0.125000"
+    }
+  ],
+  "jobs": [
+    {
+      "job": "J0001",
+      "part": "0001",
+      "required": 2
+    },
+    {
+      "job": "J0002",
+      "part": "0002",
+      "required": 3
+    },
+    {
+      "job": "J0003",
+      "part": "0003",
+      "required": 1
+    },
+    {
+      "job": "J0004",
+      "part": "0004",
+      "required": 2
+    },
+    {
+      "job": "J0005",
+      "part": "0005",
+      "required": 3
+    }
+  ],
+  "pages": [
+    [
+      "0001",
+      "0002"
+    ],
+    [
+      "0003",
+      "0004"
+    ],
+    [
+      "0005"
+    ]
+  ],
+  "before": {
+    "known_micro": -250000,
+    "nulls": 1,
+    "absent": 1,
+    "covered": 0,
+    "short": 3,
+    "unknown": 2
+  },
+  "after": {
+    "known_micro": -250000,
+    "nulls": 1,
+    "absent": 1,
+    "covered": 0,
+    "short": 3,
+    "unknown": 2
+  },
+  "final_revision": 10
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manufacturing benchmarks · Inventory replay</title>
+  <link rel="icon" href="data:,">
+  <style>/*STYLE*/</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap mastinner">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="0" y="0" width="36" height="36" rx="9" fill="#115747"/>
+        <path d="M6 26V15l8-6v8l8-6v8l8-6v13H6Z" fill="#eef8ef"/>
+        <path d="M10 22h3m4 0h3m4 0h3" stroke="#115747" stroke-width="2"/>
+      </svg>Manufacturing benchmarks
+    </div>
+    <nav aria-label="Workspace"><a href="#replay">Replay</a><a href="#results">Results</a><a href="#cases">Test cases</a></nav>
+    <span class="mode" id="mode">Local</span>
+  </div>
+</header>
+<main class="wrap">
+ <section id="replay" class="screen">
+  <div class="pagehead">
+    <div><div class="eyebrow">Inventory &amp; work orders</div>
+    <h1>Inventory replay</h1>
+    <p>Follow one receipt through a lost reply, recovery and a late update.</p></div>
+    <div class="controls">
+      <label id="choice" hidden>Transport<select id="transport">
+        <option value="json">JSON</option><option value="json+gzip">JSON + gzip</option>
+        <option value="columns">Columns</option><option value="columns+gzip">Columns + gzip</option>
+      </select></label>
+      <button id="restart">Restart</button><button id="next" class="primary">Next step</button>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="rail card">
+      <div class="railtop"><h2>Checkpoints</h2><span id="count"></span></div>
+      <ol id="steps"></ol>
+      <div class="railfoot"><span class="tick" aria-hidden="true">✓</span><span id="preflight"></span></div>
+    </aside>
+    <article class="card inventory">
+      <div class="scene" role="status" aria-live="polite" aria-atomic="true">
+        <div class="scenehead"><h2 id="headline">Reading the first page…</h2>
+        <span id="status" class="badge">Checking</span></div>
+        <p id="detail">Rows appear after validation.</p>
+        <div id="useful"></div>
+      </div>
+      <div class="kpis" id="facts"></div>
+      <div class="tabletools">
+        <h2 id="page">Stock</h2>
+        <div class="filters">
+          <input type="search" placeholder="Find a part or job" id="search" aria-label="Find a part or job">
+          <select id="filter" aria-label="Job decision">
+            <option value="">All decisions</option><option value="covered">Covered</option>
+            <option value="short">Short</option><option value="unknown">Unknown</option>
+          </select>
+        </div>
+      </div>
+      <div class="tablewrap" tabindex="0" role="region" aria-label="Ordered inventory">
+        <table id="stock">
+          <thead><tr><th>Part</th><th>Label</th><th class="numeric">On hand</th>
+            <th>Job</th><th class="numeric">Need</th><th>Decision</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="blank" id="empty" hidden></p>
+      </div>
+      <div class="tablefoot"><span id="found"></span><span id="proof"></span></div>
+    </article>
+  </div>
+  <div id="failure" role="alert" hidden></div>
+ </section>
+ <section id="results" class="screen" hidden>
+   <div class="pagehead"><div><div class="eyebrow">Measurement evidence</div><h1>Delivery results</h1>
+   <p>Compare equivalent operations within one environment. Lower times and byte counts are better.</p></div></div>
+   <div id="summary"></div>
+   <div id="comparison" class="card padded" hidden>
+     <div class="selectors"><label>Run<select id="run"></select></label><label>Operation<select id="event"></select></label></div>
+     <div id="chart"></div>
+   </div>
+   <div id="additional"></div>
+ </section>
+ <section id="cases" class="screen" hidden>
+   <div class="pagehead"><div><div class="eyebrow">Independent answers</div>
+   <h1>Same totals, different jobs</h1><p>Both updates cover one job. Only one puts stock against the requested part.</p></div></div>
+   <article class="card padded" id="twins"></article>
+   <h2 class="sectitle">Manufacturing cases</h2>
+   <div id="catalog"></div>
+ </section>
+ <noscript>Open this report in a browser with JavaScript enabled for local replay.</noscript>
+</main>
+<footer class="wrap"><span>Fictional records · No production connection</span><span>Inventory v1 &nbsp; / &nbsp; 500 rows per page</span></footer>
+<script id="payload" type="application/json">/*DATA*/</script>
+<script type="module">/*SCRIPT*/</script>
+</body>
+</html>

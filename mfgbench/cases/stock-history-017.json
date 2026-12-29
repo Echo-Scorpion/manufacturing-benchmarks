@@ -1,0 +1,24 @@
+{
+  "id": "stock-history-017",
+  "version": 1,
+  "input": {
+    "part": "0007",
+    "locations": [["W","A"],["W","B"],["E","A"]],
+    "postings": [
+      ["W","01",1,1,"A",8,null],
+      ["W","02",4,2,"A",-3,null],
+      ["W","03",4,3,"B",3,null],
+      ["W","01",1,4,"A",8,null],
+      ["E","01",1,5,"A",5,null],
+      ["W","04",2,6,"A",2,null],
+      ["W","05",2,7,"A",-2,"04"],
+      ["W","06",2,8,"A",1,null]
+    ],
+    "as_of": [[5,3],[2,5],[2,6],[4,6],[4,7],[4,8],[2,8]]
+  },
+  "expected": {
+    "part": "0007",
+    "disposition": ["applied","applied","applied","duplicate","applied","applied","reversal","applied"],
+    "balances": [[5,3,0],[8,0,5],[10,0,5],[7,3,5],[5,3,5],[6,3,5],[9,0,5]]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "recipe": {"version":1,"seed":1,"count":6,"page_size":2,"revision":10,"patch":null},
+  "patches": [
+    {"base":10,"part":"0002","on_hand":"3.000000"},
+    {"base":10,"part":"0006","on_hand":"3.000000"}
+  ],
+  "expected": {
+    "initial": ["short","unknown","unknown","short","short","unknown"],
+    "covered": ["J0002","J0006"],
+    "after": {"known_micro":2750000,"nulls":1,"absent":1,"covered":1,"short":3,"unknown":2},
+    "revision":11
+  }
+}

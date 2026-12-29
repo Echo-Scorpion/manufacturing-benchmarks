@@ -1,0 +1,38 @@
+name: Incorrect result or failed run
+description: Report a reproducible mismatch, error or installation failure using fictional data.
+title: "[Check] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use only synthetic examples. Remove local paths, tokens and business data.
+        For a sensitive concern, follow the [security policy](https://github.com/Echo-Scorpion/manufacturing-benchmarks/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Revision and environment
+      description: Include the commit or package version, OS family, Python and optional Node or adapter versions.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Smallest reproduction
+      description: Give the command and fixture name or a short fictional JSON recipe.
+      placeholder: python app.py examples/01-update-null
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior and why
+      description: Link the rule or show the calculation for the affected job, event or field.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual behavior
+      description: Include the first differing value or sanitized error, and the exit status.
+    validations:
+      required: true

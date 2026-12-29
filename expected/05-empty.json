@@ -1,0 +1,23 @@
+{
+  "status": "snapshot",
+  "rows": [],
+  "jobs": [],
+  "pages": [],
+  "before": {
+    "known_micro": 0,
+    "nulls": 0,
+    "absent": 0,
+    "covered": 0,
+    "short": 0,
+    "unknown": 0
+  },
+  "after": {
+    "known_micro": 0,
+    "nulls": 0,
+    "absent": 0,
+    "covered": 0,
+    "short": 0,
+    "unknown": 0
+  },
+  "final_revision": 10
+}

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "seed": 1,
+  "count": 5,
+  "page_size": 2,
+  "revision": 10,
+  "patch": {
+    "base": 10,
+    "part": "0002",
+    "on_hand": "3.000000"
+  }
+}

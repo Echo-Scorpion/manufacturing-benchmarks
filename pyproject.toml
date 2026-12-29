@@ -1,0 +1,28 @@
+[build-system]
+requires = []
+build-backend = "package"
+backend-path = ["tools"]
+
+[project]
+name = "mfgbench"
+version = "1.0.0"
+description = "Reproducible fictional manufacturing workloads, exact answer keys and delivery benchmarks"
+readme = "README.md"
+authors = [{name = "Echo-Scorpion"}]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["manufacturing", "erp", "benchmark", "synthetic-data", "interoperability"]
+
+[project.urls]
+Repository = "https://github.com/Echo-Scorpion/manufacturing-benchmarks"
+Documentation = "https://github.com/Echo-Scorpion/manufacturing-benchmarks/blob/main/README.md"
+Issues = "https://github.com/Echo-Scorpion/manufacturing-benchmarks/issues"
+
+[project.scripts]
+mfgbench = "mfgbench.__main__:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -1,0 +1,39 @@
+{
+  "status": "applied",
+  "rows": [
+    {
+      "part": "0001",
+      "label": "Plate",
+      "on_hand": "-0.375000"
+    }
+  ],
+  "jobs": [
+    {
+      "job": "J0001",
+      "part": "0001",
+      "required": 2
+    }
+  ],
+  "pages": [
+    [
+      "0001"
+    ]
+  ],
+  "before": {
+    "known_micro": -375000,
+    "nulls": 0,
+    "absent": 0,
+    "covered": 0,
+    "short": 1,
+    "unknown": 0
+  },
+  "after": {
+    "known_micro": 2000000,
+    "nulls": 0,
+    "absent": 0,
+    "covered": 1,
+    "short": 0,
+    "unknown": 0
+  },
+  "final_revision": 11
+}

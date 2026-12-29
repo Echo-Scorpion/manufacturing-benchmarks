@@ -1,0 +1,30 @@
+name: Workload or comparison proposal
+description: Suggest a fictional case, a second implementation or a fairer measurement.
+title: "[Workload] "
+body:
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision under test
+      description: What plausible failure would this catch, and who would use the result?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal fictional recipe
+      description: Supply a short input, ordering, seed or revision history. Explain where the data came from. Never attach an export.
+    validations:
+      required: true
+  - type: textarea
+    id: oracle
+    attributes:
+      label: Independently checked answer
+      description: Give the exact expected state or decision and show how a second team can derive it.
+    validations:
+      required: true
+  - type: textarea
+    id: measurement
+    attributes:
+      label: Measurement plan, if applicable
+      description: Name the JSON control, comparison arm, matching work, timing boundaries, failure checks and repetitions.

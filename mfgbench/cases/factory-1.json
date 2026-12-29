@@ -1,0 +1,11 @@
+{
+  "recipe": {"version":"factory-1","rows":1000000,"events":100000,"page_size":500,"seed":1},
+  "before": {"known_micro":2362492750000,"covered":399998,"short":400002,"unknown":200000,"absent":100000,"nulls":100000},
+  "after": {"known_micro":2347890425392,"covered":397527,"short":404487,"unknown":197986,"absent":97993,"nulls":99993},
+  "streams": {
+    "initial": {"count":1000000,"bytes":110669471,"sha256":"d1bb94f90d6113f0d0884319b14ab72d4e1f4f85dae7a238b8acd0a5fa7b72dd"},
+    "events": {"count":100000,"bytes":15721865,"sha256":"1427e77329b36e2454f35c41f6132370efa2f531b4acaaab3ac501c28422f4b8"},
+    "final": {"count":1000000,"bytes":110702974,"sha256":"6d82a7794c5191ce3640c192648ba74f53e28e18e82b8ec9fc740ead3b97b0a4"}
+  },
+  "revision":80010,"outcomes":{"applied":80000,"stale":10000,"recovered":10000}
+}
