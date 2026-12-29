@@ -2,6 +2,8 @@
 
 A good change lets a second team work out the answer without running the implementation being measured.
 
+The [code of conduct](https://github.com/Echo-Scorpion/manufacturing-benchmarks/blob/main/CODE_OF_CONDUCT.md) covers participation in issues, benchmark discussions and reviews.
+
 ## Start from a small case
 
 1. Run the [five-part example](README.md#try-five-parts). Read the [contract](SPEC.md) and the [recipe for the workload](docs/RECIPES.md) you want to change.
